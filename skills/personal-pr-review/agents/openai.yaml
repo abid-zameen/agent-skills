@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personal PR Review"
+  short_description: "Draft and publish approved GitHub PR review comments"
+  default_prompt: "Review the provided GitHub pull request using my personal review policy, draft numbered findings, and publish only the findings I explicitly approve."
